@@ -1,0 +1,12 @@
+#include<stdio.h>
+#include<string.h>
+int main()
+{
+    char s1[10]="tanmay";
+    char s2[10]="sahu";
+    int i;
+    i=strcmp(s1,s2);
+    printf("%d",i);
+return 0;
+}
+    

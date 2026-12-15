@@ -1,0 +1,9 @@
+#include<stdio.h>
+#include<string.h>
+int main()
+{
+    int i;
+    i=strlen("tanmay");
+    printf("%d",i);
+    return 0;
+}

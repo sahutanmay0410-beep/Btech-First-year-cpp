@@ -1,0 +1,13 @@
+#include<stdio.h>
+int add()
+{
+    int a=10,b=40;
+    return(a+b);
+}
+    int main()
+{
+int x;
+x=add();
+printf("sum=%d",x);
+return 0;    
+}
